@@ -28,7 +28,7 @@
     .island-shell{position:fixed;top:14px;left:0;right:0;z-index:80;display:flex;justify-content:center;padding:0 12px;pointer-events:none}
     .dynamic-island{pointer-events:auto;width:min(362px,100%);background:linear-gradient(145deg,#2D221B,#1D1611);color:var(--paper);border-radius:32px;padding:9px 14px;box-shadow:0 14px 34px rgba(36,28,22,.34),0 0 0 1px rgba(212,184,149,.24);cursor:pointer;overflow:hidden;transition:width .44s var(--ease-spring),padding .44s var(--ease-spring),border-radius .44s var(--ease-spring),box-shadow .35s ease;will-change:width}
     .dynamic-island.playing{box-shadow:0 18px 38px rgba(36,28,22,.38),0 0 0 1.5px rgba(192,142,58,.58)}
-    .dynamic-island.expanded{width:min(468px,100%);border-radius:28px;padding:15px 18px 18px;cursor:default}
+    .dynamic-island.expanded{width:min(490px,100%);border-radius:28px;padding:15px 18px 18px;cursor:default}
     .island-bar{display:flex;align-items:center;justify-content:space-between;gap:10px;cursor:pointer}
     .island-meta{display:flex;align-items:center;gap:10px;min-width:0}
     .disc-emblem{width:36px;height:36px;border-radius:50%;flex-shrink:0;background:conic-gradient(from 0deg,var(--terracotta),var(--ochre),var(--sage),var(--terracotta));display:grid;place-items:center;box-shadow:0 0 0 2px rgba(239,226,203,.14);animation:discSpin 6s linear infinite;animation-play-state:paused}
@@ -53,7 +53,7 @@
     .dynamic-island.expanded .pill-play-btn.close-x{display:grid}
     .pill-play-btn.close-x:hover{background:rgba(198,107,61,.88);color:var(--paper)}
     .island-panel{max-height:0;opacity:0;transform:translateY(-6px);transition:max-height .4s var(--ease-spring),opacity .26s ease,transform .4s var(--ease-spring),margin-top .4s var(--ease-spring);pointer-events:none}
-    .dynamic-island.expanded .island-panel{max-height:220px;opacity:1;transform:translateY(0);margin-top:14px;pointer-events:auto}
+    .dynamic-island.expanded .island-panel{max-height:280px;opacity:1;transform:translateY(0);margin-top:14px;pointer-events:auto}
     .seek-wrap{padding:6px 0;cursor:pointer;touch-action:none}
     .seek-bar{width:100%;height:6px;border-radius:99px;background:rgba(239,226,203,.16);position:relative}
     .seek-fill{width:0%;height:100%;border-radius:99px;background:linear-gradient(90deg,var(--terracotta),var(--ochre));position:relative}
@@ -63,10 +63,10 @@
     .track-switchers{display:flex;gap:6px}
     .track-btn{border:none;border-radius:99px;padding:6px 12px;font-family:inherit;font-size:12px;font-weight:600;background:rgba(239,226,203,.1);color:var(--oat);cursor:pointer}
     .track-btn.active{background:var(--terracotta);color:var(--paper)}
-    .transport{display:flex;align-items:center;gap:6px}
+    .transport{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
     .round-btn{width:32px;height:32px;border-radius:50%;border:none;background:rgba(239,226,203,.12);color:var(--paper);display:grid;place-items:center;cursor:pointer;font-family:inherit;font-size:10.5px;font-weight:700;transition:transform .24s var(--ease-spring),background-color .2s ease}
     .round-btn:hover{background:rgba(239,226,203,.22);transform:scale(1.1)}
-    .round-btn.primary{width:38px;height:38px;background:var(--terracotta)}
+    .round-btn.primary{width:38px;height:38px;background:var(--terracotta)}.round-btn.loop-btn{width:auto;padding:0 11px;border-radius:99px;display:inline-flex;align-items:center;justify-content:center;gap:5px;white-space:nowrap;font-size:11.5px}.round-btn.loop-on{background:var(--terracotta);color:var(--paper)}
     .volume-row{display:flex;align-items:center;gap:10px;padding-top:10px;border-top:1px solid rgba(239,226,203,.1)}
     .vol-icon-btn{width:28px;height:28px;border-radius:50%;border:none;background:transparent;color:var(--oat);display:grid;place-items:center;cursor:pointer;flex-shrink:0}
     .vol-slider{-webkit-appearance:none;appearance:none;width:100%;height:5px;border-radius:99px;background:linear-gradient(90deg,var(--terracotta) 0%,var(--ochre) 29%,rgba(239,226,203,.18) 29%);outline:none;cursor:pointer}
@@ -210,13 +210,14 @@
         <div class="seek-wrap" id="seekWrap"><div class="seek-bar" id="seekBar"><div class="seek-fill" id="seekFill"><div class="seek-thumb"></div></div></div></div>
         <div class="seek-times"><span id="curTime">0:00</span><span id="durTime">0:00</span></div>
         <div class="panel-controls">
-         <div class="track-switchers"><button type="button" class="track-btn active" data-track="0">Bản 1</button><button type="button" class="track-btn" data-track="1">Cry For Me</button></div>
+          <div class="track-switchers"><button type="button" class="track-btn active" data-track="0">Bản 1</button><button type="button" class="track-btn" data-track="1">Cry For Me</button></div>
           <div class="transport">
             <button type="button" class="round-btn" id="prevBtn" aria-label="Bài trước"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M6 6h2v12H6zm3.5 6l8.5 6V6z"/></svg></button>
             <button type="button" class="round-btn" id="rewBtn" aria-label="Tua lùi 10 giây">-10s</button>
             <button type="button" class="round-btn primary" id="mainPlayBtn" aria-label="Phát hoặc tạm dừng"><svg id="mainIcon" width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></button>
             <button type="button" class="round-btn" id="fwdBtn" aria-label="Tua tới 10 giây">+10s</button>
             <button type="button" class="round-btn" id="nextBtn" aria-label="Bài tiếp theo"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M16 18h2V6h-2zM6 18l8.5-6L6 6z"/></svg></button>
+            <button type="button" class="round-btn loop-btn loop-on" id="loopBtn" aria-label="Lặp lại: Bật" title="Lặp lại: Bật"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="17 1 21 5 17 9"/><path d="M3 11V9a4 4 0 0 1 4-4h14"/><polyline points="7 23 3 19 7 15"/><path d="M21 13v2a4 4 0 0 1-4 4H3"/></svg><span id="loopText">Lặp lại: Bật</span></button>
           </div>
         </div>
         <div class="volume-row">
@@ -415,15 +416,18 @@
       }
 
       const songs = [
-  { src: "nhac1.mp3", title: "Khúc Hát Mừng Sinh Nhật tặng Cô", sub: "Bản 1 • Lớp 7A4" },
-  { src: "cryforme.mp3", title: "Cry For Me", sub: "Cry For Me" }
-];
+        { src: "nhac1.mp3", title: "Khúc Hát Mừng Sinh Nhật tặng Cô", sub: "Bản 1 • Lớp 7A4" },
+        { src: "cryforme.mp3", title: "Cry For Me", sub: "Cry For Me" }
+      ];
       const welcomeVeil = document.getElementById("welcomeVeil"), island = document.getElementById("dynamicIsland"), islandBar = document.getElementById("islandBar"), islandPanel = document.getElementById("islandPanel"), closeIslandBtn = document.getElementById("closeIslandBtn");
       const audio = document.getElementById("bgAudio"), songTitle = document.getElementById("songTitle"), songSub = document.getElementById("songSub");
       const miniPlayBtn = document.getElementById("miniPlayBtn"), mainPlayBtn = document.getElementById("mainPlayBtn"), miniIcon = document.getElementById("miniIcon"), mainIcon = document.getElementById("mainIcon");
       const prevBtn = document.getElementById("prevBtn"), nextBtn = document.getElementById("nextBtn"), rewBtn = document.getElementById("rewBtn"), fwdBtn = document.getElementById("fwdBtn");
       const seekWrap = document.getElementById("seekWrap"), seekBar = document.getElementById("seekBar"), seekFill = document.getElementById("seekFill"), curTime = document.getElementById("curTime"), durTime = document.getElementById("durTime"), trackBtns = document.querySelectorAll(".track-btn");
       const muteBtn = document.getElementById("muteBtn"), volIcon = document.getElementById("volIcon"), volSlider = document.getElementById("volSlider"), volPct = document.getElementById("volPct");
+      const loopBtn = document.getElementById("loopBtn"), loopText = document.getElementById("loopText");
+      let isLoop = true;
+      audio.loop = true;
 
       const initialVol = getInitialVolume();
       let songIdx = 0, isPlaying = false, isMuted = initialVol === 0, lastVolume = initialVol > 0 ? initialVol : 29, isSeeking = false, chimeTimer = null, chimeCtx = null, triedFallbackSrc = false, entered = false;
@@ -493,7 +497,20 @@
       trackBtns.forEach(function (b) { b.addEventListener("click", function (e) { e.stopPropagation(); loadTrack(parseInt(b.dataset.track, 10), true); }); });
       audio.addEventListener("timeupdate", function () { if (!audio.duration || isSeeking) return; seekFill.style.width = ((audio.currentTime / audio.duration) * 100) + "%"; curTime.textContent = fmt(audio.currentTime); durTime.textContent = fmt(audio.duration); });
       audio.addEventListener("loadedmetadata", function () { durTime.textContent = fmt(audio.duration); });
-      audio.addEventListener("ended", function () { loadTrack(songIdx + 1, true); });
+      loopBtn.addEventListener("click", function (e) {
+        e.stopPropagation();
+        isLoop = !isLoop;
+        audio.loop = isLoop;
+        loopBtn.classList.toggle("loop-on", isLoop);
+        const label = isLoop ? "Lặp lại: Bật" : "Lặp lại: Tắt";
+        loopText.textContent = label;
+        loopBtn.title = label;
+        loopBtn.setAttribute("aria-label", label);
+      });
+      audio.addEventListener("ended", function () {
+        if (isLoop) { audio.currentTime = 0; playTrack(); }
+        else { loadTrack(songIdx + 1, true); }
+      });
       function scrubX(x) { if (!audio.duration) return; const r = seekBar.getBoundingClientRect(), ratio = Math.min(Math.max((x - r.left) / r.width, 0), 1); seekFill.style.width = (ratio * 100) + "%"; curTime.textContent = fmt(ratio * audio.duration); return ratio * audio.duration; }
       seekWrap.addEventListener("pointerdown", function (e) { e.stopPropagation(); if (!audio.duration) return; isSeeking = true; seekWrap.setPointerCapture(e.pointerId); const t = scrubX(e.clientX); if (typeof t === "number") audio.currentTime = t; });
       seekWrap.addEventListener("pointermove", function (e) { if (!isSeeking) return; const t = scrubX(e.clientX); if (typeof t === "number") audio.currentTime = t; });
