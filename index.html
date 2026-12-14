@@ -6,24 +6,19 @@
   <title>Chả có gì ở đây cả!!!🥀🥀</title>
   
   <!-- 🥀 -->
-  <script src="https://cdn.tailwindcss.com"></script>
-  
-  <!-- 🥀 -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Plus+Jakarta+Sans:wght@500;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet">
 
   <style>
     /* 🥀 */
     :root {
       --bg-base: #05050a;
-      --blob-1: linear-gradient(135deg, #6366f1 0%, #a855f7 50%, #ec4899 100%);
-      --blob-2: linear-gradient(135deg, #06b6d4 0%, #3b82f6 60%, #8b5cf6 100%);
-      --blob-3: linear-gradient(135deg, #f43f5e 0%, #fb923c 50%, #c084fc 100%);
-      --blob-4: linear-gradient(135deg, #10b981 0%, #0ea5e9 100%);
-      --glass-tint: rgba(255, 255, 255, 0.045);
-      --glass-border-highlight: rgba(255, 255, 255, 0.42);
-      --glass-shadow: 0 32px 72px -12px rgba(0, 0, 0, 0.75), 0 0 40px rgba(139, 92, 246, 0.15);
+      --blob-1: radial-gradient(circle at 35% 35%, #a855f7 0%, #6366f1 48%, rgba(236, 72, 153, 0) 74%);
+      --blob-2: radial-gradient(circle at 60% 40%, #06b6d4 0%, #3b82f6 50%, rgba(139, 92, 246, 0) 74%);
+      --blob-3: radial-gradient(circle at 50% 50%, #f43f5e 0%, #fb923c 45%, rgba(192, 132, 252, 0) 72%);
+      --blob-4: radial-gradient(circle at 40% 60%, #10b981 0%, #0ea5e9 48%, rgba(14, 165, 233, 0) 72%);
+      --glass-shadow: 0 28px 64px -12px rgba(0, 0, 0, 0.72), 0 0 36px rgba(139, 92, 246, 0.14);
       --mouse-x: 50%;
       --mouse-y: 50%;
     }
@@ -31,21 +26,21 @@
     /* 🥀 */
     [data-theme="ocean"] {
       --bg-base: #030811;
-      --blob-1: linear-gradient(135deg, #0284c7 0%, #2dd4bf 50%, #38bdf8 100%);
-      --blob-2: linear-gradient(135deg, #1d4ed8 0%, #06b6d4 60%, #818cf8 100%);
-      --blob-3: linear-gradient(135deg, #0f766e 0%, #34d399 50%, #0ea5e9 100%);
-      --blob-4: linear-gradient(135deg, #6366f1 0%, #22d3ee 100%);
-      --glass-shadow: 0 32px 72px -12px rgba(0, 0, 0, 0.8), 0 0 45px rgba(6, 182, 212, 0.18);
+      --blob-1: radial-gradient(circle at 35% 35%, #2dd4bf 0%, #0284c7 48%, rgba(56, 189, 248, 0) 74%);
+      --blob-2: radial-gradient(circle at 60% 40%, #06b6d4 0%, #1d4ed8 50%, rgba(129, 140, 248, 0) 74%);
+      --blob-3: radial-gradient(circle at 50% 50%, #34d399 0%, #0f766e 45%, rgba(14, 165, 233, 0) 72%);
+      --blob-4: radial-gradient(circle at 40% 60%, #22d3ee 0%, #6366f1 48%, rgba(34, 211, 238, 0) 72%);
+      --glass-shadow: 0 28px 64px -12px rgba(0, 0, 0, 0.78), 0 0 40px rgba(6, 182, 212, 0.16);
     }
 
     /* 🥀 */
     [data-theme="velvet"] {
       --bg-base: #0b0408;
-      --blob-1: linear-gradient(135deg, #e11d48 0%, #9333ea 50%, #f59e0b 100%);
-      --blob-2: linear-gradient(135deg, #be123c 0%, #f43f5e 60%, #fb7185 100%);
-      --blob-3: linear-gradient(135deg, #7e22ce 0%, #db2777 50%, #f97316 100%);
-      --blob-4: linear-gradient(135deg, #ec4899 0%, #f43f5e 100%);
-      --glass-shadow: 0 32px 72px -12px rgba(0, 0, 0, 0.82), 0 0 45px rgba(244, 63, 94, 0.2);
+      --blob-1: radial-gradient(circle at 35% 35%, #e11d48 0%, #9333ea 48%, rgba(245, 158, 11, 0) 74%);
+      --blob-2: radial-gradient(circle at 60% 40%, #f43f5e 0%, #be123c 50%, rgba(251, 113, 133, 0) 74%);
+      --blob-3: radial-gradient(circle at 50% 50%, #db2777 0%, #7e22ce 45%, rgba(249, 115, 22, 0) 72%);
+      --blob-4: radial-gradient(circle at 40% 60%, #f43f5e 0%, #ec4899 48%, rgba(244, 63, 94, 0) 72%);
+      --glass-shadow: 0 28px 64px -12px rgba(0, 0, 0, 0.8), 0 0 40px rgba(244, 63, 94, 0.18);
     }
 
     * {
@@ -61,9 +56,9 @@
       height: 100%;
       overflow: hidden;
       background-color: var(--bg-base);
-      font-family: 'Inter', sans-serif;
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
       color: #ffffff;
-      transition: background-color 1.2s cubic-bezier(0.22, 1, 0.36, 1);
+      transition: background-color 0.9s cubic-bezier(0.22, 1, 0.36, 1);
     }
 
     /* 🥀 */
@@ -72,122 +67,87 @@
       inset: 0;
       z-index: 2;
       pointer-events: none;
-      opacity: 0.035;
-      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
+      opacity: 0.03;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 160 160' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
     }
 
     /* 🥀 */
     .ambient-canvas {
       position: fixed;
-      inset: -15%;
+      inset: 0;
       z-index: 1;
       pointer-events: none;
       overflow: hidden;
-      filter: blur(18px);
+      contain: strict;
     }
 
     .liquid-blob {
       position: absolute;
-      border-radius: 42% 58% 70% 30% / 45% 45% 55% 55%;
-      opacity: 0.82;
-      will-change: transform, border-radius;
-      transition: background 1.2s ease;
+      border-radius: 50%;
+      opacity: 0.88;
+      will-change: transform;
+      transform: translate3d(0, 0, 0);
     }
 
     .blob-1 {
-      width: clamp(320px, 44vw, 620px);
-      height: clamp(320px, 44vw, 620px);
-      top: 8%;
-      left: 14%;
+      width: clamp(360px, 52vw, 720px);
+      height: clamp(360px, 52vw, 720px);
+      top: -4%;
+      left: 6%;
       background: var(--blob-1);
-      animation: 
-        morphBlob 14s ease-in-out infinite alternate,
-        floatBlob1 20s ease-in-out infinite alternate;
+      animation: floatBlob1 18s ease-in-out infinite alternate;
     }
 
     .blob-2 {
-      width: clamp(300px, 40vw, 560px);
-      height: clamp(300px, 40vw, 560px);
-      bottom: 6%;
-      right: 12%;
+      width: clamp(340px, 48vw, 660px);
+      height: clamp(340px, 48vw, 660px);
+      bottom: -6%;
+      right: 4%;
       background: var(--blob-2);
-      animation: 
-        morphBlobReverse 16s ease-in-out infinite alternate,
-        floatBlob2 23s ease-in-out infinite alternate;
+      animation: floatBlob2 21s ease-in-out infinite alternate;
     }
 
     .blob-3 {
-      width: clamp(240px, 32vw, 440px);
-      height: clamp(240px, 32vw, 440px);
-      top: 38%;
-      left: 42%;
+      width: clamp(280px, 38vw, 520px);
+      height: clamp(280px, 38vw, 520px);
+      top: 30%;
+      left: 36%;
       background: var(--blob-3);
-      opacity: 0.7;
-      animation: 
-        morphBlob 18s ease-in-out infinite alternate-reverse,
-        floatBlob3 19s ease-in-out infinite alternate;
+      opacity: 0.78;
+      animation: floatBlob3 17s ease-in-out infinite alternate;
     }
 
     .blob-4 {
-      width: clamp(180px, 24vw, 340px);
-      height: clamp(180px, 24vw, 340px);
-      top: 18%;
-      right: 24%;
+      width: clamp(220px, 30vw, 420px);
+      height: clamp(220px, 30vw, 420px);
+      top: 10%;
+      right: 18%;
       background: var(--blob-4);
-      opacity: 0.65;
-      animation: 
-        morphBlobReverse 12s ease-in-out infinite alternate,
-        floatBlob4 17s ease-in-out infinite alternate;
-    }
-
-    @keyframes morphBlob {
-      0% {
-        border-radius: 42% 58% 70% 30% / 45% 45% 55% 55%;
-      }
-      33% {
-        border-radius: 70% 30% 46% 54% / 30% 29% 71% 70%;
-      }
-      66% {
-        border-radius: 100% 60% 60% 100% / 100% 100% 60% 60%;
-      }
-      100% {
-        border-radius: 38% 62% 52% 48% / 62% 38% 62% 38%;
-      }
-    }
-
-    @keyframes morphBlobReverse {
-      0% {
-        border-radius: 60% 40% 30% 70% / 60% 30% 70% 40%;
-      }
-      50% {
-        border-radius: 30% 60% 70% 40% / 50% 60% 30% 60%;
-      }
-      100% {
-        border-radius: 55% 45% 65% 35% / 40% 55% 45% 60%;
-      }
+      opacity: 0.72;
+      animation: floatBlob4 15s ease-in-out infinite alternate;
     }
 
     @keyframes floatBlob1 {
-      0% { transform: translate3d(0, 0, 0) rotate(0deg) scale(1); }
-      50% { transform: translate3d(12vw, 8vh, 0) rotate(120deg) scale(1.08); }
-      100% { transform: translate3d(-4vw, 15vh, 0) rotate(240deg) scale(0.95); }
+      0% { transform: translate3d(0, 0, 0) scale(1); }
+      50% { transform: translate3d(10vw, 7vh, 0) scale(1.08); }
+      100% { transform: translate3d(-4vw, 13vh, 0) scale(0.95); }
     }
 
     @keyframes floatBlob2 {
-      0% { transform: translate3d(0, 0, 0) rotate(0deg) scale(1.04); }
-      50% { transform: translate3d(-14vw, -9vh, 0) rotate(-110deg) scale(0.94); }
-      100% { transform: translate3d(5vw, -16vh, 0) rotate(-220deg) scale(1.08); }
+      0% { transform: translate3d(0, 0, 0) scale(1.04); }
+      50% { transform: translate3d(-11vw, -8vh, 0) scale(0.94); }
+      100% { transform: translate3d(4vw, -14vh, 0) scale(1.07); }
     }
 
     @keyframes floatBlob3 {
-      0% { transform: translate3d(-10vw, -6vh, 0) rotate(0deg) scale(0.95); }
-      50% { transform: translate3d(8vw, 10vh, 0) rotate(150deg) scale(1.12); }
-      100% { transform: translate3d(-6vw, 4vh, 0) rotate(300deg) scale(1); }
+      0% { transform: translate3d(-8vw, -5vh, 0) scale(0.95); }
+      50% { transform: translate3d(7vw, 9vh, 0) scale(1.1); }
+      100% { transform: translate3d(-5vw, 3vh, 0) scale(1); }
     }
 
     @keyframes floatBlob4 {
       0% { transform: translate3d(0, 0, 0) scale(1); }
-      100% { transform: translate3d(-18vw, 22vh, 0) scale(1.15); }
+      100% { transform: translate3d(-14vw, 18vh, 0) scale(1.12); }
     }
 
     /* 🥀 */
@@ -201,14 +161,14 @@
       align-items: center;
       justify-content: center;
       padding: 1.5rem;
-      perspective: 1200px;
+      perspective: 1100px;
     }
 
     .glass-card-wrapper {
       position: relative;
       transform-style: preserve-3d;
       will-change: transform;
-      transition: transform 0.12s cubic-bezier(0.2, 0.8, 0.2, 1);
+      transform: translate3d(0, 0, 0);
     }
 
     .liquid-glass-card {
@@ -216,8 +176,6 @@
       width: min(92vw, 660px);
       padding: clamp(2.75rem, 6vw, 4.75rem) clamp(1.75rem, 5vw, 3.75rem);
       border-radius: 40px;
-      
-      /* 🥀 */
       background: linear-gradient(
         135deg,
         rgba(255, 255, 255, 0.11) 0%,
@@ -225,37 +183,23 @@
         rgba(255, 255, 255, 0.015) 75%,
         rgba(255, 255, 255, 0.07) 100%
       );
-      backdrop-filter: blur(36px) saturate(190%) contrast(108%);
-      -webkit-backdrop-filter: blur(36px) saturate(190%) contrast(108%);
-      
-      /* 🥀 */
+      backdrop-filter: blur(28px) saturate(180%);
+      -webkit-backdrop-filter: blur(28px) saturate(180%);
       box-shadow: 
         var(--glass-shadow),
-        inset 0 1.5px 1.5px 0 rgba(255, 255, 255, 0.48),
+        inset 0 1.5px 1.5px 0 rgba(255, 255, 255, 0.46),
         inset 0 -1.5px 2px 0 rgba(255, 255, 255, 0.14),
         inset 1.5px 0 2px 0 rgba(255, 255, 255, 0.22),
         inset -1.5px 0 2px 0 rgba(255, 255, 255, 0.12);
-      
       overflow: hidden;
       cursor: pointer;
-      transition: box-shadow 0.6s ease, transform 0.35s cubic-bezier(0.34, 1.56, 0.64, 1);
-      animation: cardBreathing 7s ease-in-out infinite alternate;
+      contain: layout paint;
+      animation: cardBreathing 6.5s ease-in-out infinite alternate;
     }
 
     @keyframes cardBreathing {
-      0% {
-        border-radius: 38px 42px 40px 39px;
-      }
-      50% {
-        border-radius: 42px 38px 43px 37px;
-      }
-      100% {
-        border-radius: 39px 41px 38px 42px;
-      }
-    }
-
-    .liquid-glass-card:active {
-      transform: scale(0.982);
+      0% { transform: scale3d(1, 1, 1); }
+      100% { transform: scale3d(1.012, 0.992, 1); }
     }
 
     /* 🥀 */
@@ -266,7 +210,7 @@
       border-radius: inherit;
       padding: 1.5px;
       background: radial-gradient(
-        420px circle at var(--mouse-x) var(--mouse-y),
+        380px circle at var(--mouse-x) var(--mouse-y),
         rgba(255, 255, 255, 0.85),
         rgba(255, 255, 255, 0.22) 35%,
         rgba(255, 255, 255, 0.04) 70%
@@ -286,15 +230,13 @@
       inset: 0;
       border-radius: inherit;
       background: radial-gradient(
-        520px circle at var(--mouse-x) var(--mouse-y),
-        rgba(255, 255, 255, 0.20) 0%,
-        rgba(255, 255, 255, 0.05) 38%,
+        480px circle at var(--mouse-x) var(--mouse-y),
+        rgba(255, 255, 255, 0.18) 0%,
+        rgba(255, 255, 255, 0.04) 40%,
         transparent 70%
       );
-      mix-blend-mode: overlay;
       pointer-events: none;
       z-index: 2;
-      transition: opacity 0.3s ease;
     }
 
     /* 🥀 */
@@ -306,11 +248,11 @@
       height: 85%;
       background: linear-gradient(
         180deg,
-        rgba(255, 255, 255, 0.16) 0%,
+        rgba(255, 255, 255, 0.15) 0%,
         rgba(255, 255, 255, 0.03) 55%,
         transparent 100%
       );
-      transform: rotate(-12deg);
+      transform: rotate(-12deg) translateZ(0);
       border-radius: 50%;
       pointer-events: none;
       z-index: 1;
@@ -348,13 +290,13 @@
       height: 6px;
       border-radius: 50%;
       background: #e2e8f0;
-      box-shadow: 0 0 10px rgba(255, 255, 255, 0.9);
+      box-shadow: 0 0 8px rgba(255, 255, 255, 0.85);
       animation: pulseDot 2.4s ease-in-out infinite;
     }
 
     @keyframes pulseDot {
-      0%, 100% { opacity: 0.45; transform: scale(0.85); }
-      50% { opacity: 1; transform: scale(1.2); }
+      0%, 100% { opacity: 0.45; transform: scale3d(0.85, 0.85, 1); }
+      50% { opacity: 1; transform: scale3d(1.2, 1.2, 1); }
     }
 
     .main-headline {
@@ -372,17 +314,17 @@
         #cbd5e1 75%,
         #ffffff 92%
       );
-      background-size: 220% auto;
+      background-size: 200% auto;
       -webkit-background-clip: text;
       background-clip: text;
       -webkit-text-fill-color: transparent;
-      filter: drop-shadow(0 6px 24px rgba(0, 0, 0, 0.35));
-      animation: textShimmer 6s linear infinite;
+      text-shadow: 0 6px 24px rgba(0, 0, 0, 0.25);
+      animation: textShimmer 5.5s linear infinite;
     }
 
     @keyframes textShimmer {
       0% { background-position: 0% center; }
-      100% { background-position: 220% center; }
+      100% { background-position: 200% center; }
     }
 
     .rose-cluster {
@@ -390,13 +332,13 @@
       align-items: center;
       margin-left: 0.15em;
       -webkit-text-fill-color: initial;
-      filter: drop-shadow(0 6px 14px rgba(244, 63, 94, 0.35));
     }
 
     .rose-emoji {
       display: inline-block;
       transform-origin: bottom center;
-      animation: wiltedSway 3.8s ease-in-out infinite;
+      will-change: transform;
+      animation: wiltedSway 3.6s ease-in-out infinite;
     }
 
     .rose-emoji:nth-child(2) {
@@ -405,12 +347,8 @@
     }
 
     @keyframes wiltedSway {
-      0%, 100% {
-        transform: rotate(-4deg) translateY(0px);
-      }
-      50% {
-        transform: rotate(7deg) translateY(-4px);
-      }
+      0%, 100% { transform: rotate(-4deg) translate3d(0, 0, 0); }
+      50% { transform: rotate(7deg) translate3d(0, -4px, 0); }
     }
 
     .sub-caption {
@@ -429,16 +367,14 @@
       border-radius: 50%;
       background: radial-gradient(
         circle at 30% 30%,
-        rgba(255, 255, 255, 0.35) 0%,
-        rgba(255, 255, 255, 0.06) 55%,
-        rgba(255, 255, 255, 0.18) 100%
+        rgba(255, 255, 255, 0.42) 0%,
+        rgba(255, 255, 255, 0.08) 55%,
+        rgba(255, 255, 255, 0.2) 100%
       );
-      backdrop-filter: blur(14px) saturate(180%);
-      -webkit-backdrop-filter: blur(14px) saturate(180%);
       box-shadow: 
-        0 14px 32px rgba(0, 0, 0, 0.4),
+        0 12px 26px rgba(0, 0, 0, 0.38),
         inset 0 1.5px 2px rgba(255, 255, 255, 0.65),
-        inset 0 -2px 4px rgba(0, 0, 0, 0.25);
+        inset 0 -2px 4px rgba(0, 0, 0, 0.22);
       pointer-events: none;
       z-index: 6;
       will-change: transform;
@@ -477,13 +413,13 @@
     }
 
     @keyframes orbFloat1 {
-      0% { transform: translate3d(0, 0, 30px) scale(1); }
-      100% { transform: translate3d(-8px, -16px, 45px) scale(1.07); }
+      0% { transform: translate3d(0, 0, 30px) scale3d(1, 1, 1); }
+      100% { transform: translate3d(-8px, -16px, 45px) scale3d(1.07, 1.07, 1); }
     }
 
     @keyframes orbFloat2 {
-      0% { transform: translate3d(0, 0, 25px) scale(1); }
-      100% { transform: translate3d(10px, 14px, 40px) scale(0.94); }
+      0% { transform: translate3d(0, 0, 25px) scale3d(1, 1, 1); }
+      100% { transform: translate3d(10px, 14px, 40px) scale3d(0.94, 0.94, 1); }
     }
 
     @keyframes orbFloat3 {
@@ -494,33 +430,30 @@
     /* 🥀 */
     .liquid-ripple {
       position: absolute;
+      width: 660px;
+      height: 660px;
       border-radius: 50%;
-      transform: translate(-50%, -50%) scale(0);
       pointer-events: none;
       z-index: 3;
+      will-change: transform, opacity;
       background: radial-gradient(
         circle,
         rgba(255, 255, 255, 0.02) 0%,
-        rgba(255, 255, 255, 0.22) 55%,
-        rgba(255, 255, 255, 0.45) 72%,
+        rgba(255, 255, 255, 0.2) 55%,
+        rgba(255, 255, 255, 0.42) 72%,
         transparent 80%
       );
-      box-shadow: inset 0 0 18px rgba(255, 255, 255, 0.35);
-      animation: rippleExpand 1.15s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+      animation: rippleExpand 1.05s cubic-bezier(0.16, 1, 0.3, 1) forwards;
     }
 
     @keyframes rippleExpand {
       0% {
-        width: 10px;
-        height: 10px;
-        opacity: 0.95;
-        transform: translate(-50%, -50%) scale(1);
+        opacity: 0.9;
+        transform: translate3d(-50%, -50%, 0) scale3d(0.02, 0.02, 1);
       }
       100% {
-        width: 680px;
-        height: 680px;
         opacity: 0;
-        transform: translate(-50%, -50%) scale(1);
+        transform: translate3d(-50%, -50%, 0) scale3d(1, 1, 1);
       }
     }
 
@@ -530,30 +463,29 @@
       border-radius: 50%;
       pointer-events: none;
       z-index: 20;
+      will-change: transform, opacity;
       background: radial-gradient(
         circle at 30% 30%,
-        rgba(255, 255, 255, 0.55) 0%,
-        rgba(255, 255, 255, 0.08) 60%,
-        rgba(255, 255, 255, 0.25) 100%
+        rgba(255, 255, 255, 0.65) 0%,
+        rgba(255, 255, 255, 0.12) 60%,
+        rgba(255, 255, 255, 0.3) 100%
       );
-      backdrop-filter: blur(8px);
-      -webkit-backdrop-filter: blur(8px);
-      box-shadow: inset 0 1px 1.5px rgba(255, 255, 255, 0.75);
-      animation: bubbleRise var(--dur, 2.2s) cubic-bezier(0.22, 1, 0.36, 1) forwards;
+      box-shadow: inset 0 1px 1.5px rgba(255, 255, 255, 0.8);
+      animation: bubbleRise var(--dur, 2s) cubic-bezier(0.22, 1, 0.36, 1) forwards;
     }
 
     @keyframes bubbleRise {
       0% {
         opacity: 0;
-        transform: translate(-50%, -50%) scale(0.3);
+        transform: translate3d(-50%, -50%, 0) scale3d(0.3, 0.3, 1);
       }
       18% {
         opacity: 0.95;
-        transform: translate(-50%, -50%) scale(1);
+        transform: translate3d(-50%, -50%, 0) scale3d(1, 1, 1);
       }
       100% {
         opacity: 0;
-        transform: translate(calc(-50% + var(--drift-x, 0px)), calc(-50% - 140px)) scale(1.18);
+        transform: translate3d(calc(-50% + var(--drift-x, 0px)), calc(-50% - 135px), 0) scale3d(1.15, 1.15, 1);
       }
     }
 
@@ -562,19 +494,19 @@
       position: fixed;
       bottom: clamp(1.25rem, 4vh, 2.25rem);
       left: 50%;
-      transform: translateX(-50%);
+      transform: translate3d(-50%, 0, 0);
       z-index: 30;
       display: flex;
       align-items: center;
       gap: 0.45rem;
       padding: 0.45rem;
       border-radius: 9999px;
-      background: rgba(255, 255, 255, 0.06);
-      backdrop-filter: blur(24px) saturate(180%);
-      -webkit-backdrop-filter: blur(24px) saturate(180%);
+      background: rgba(255, 255, 255, 0.065);
+      backdrop-filter: blur(20px) saturate(170%);
+      -webkit-backdrop-filter: blur(20px) saturate(170%);
       border: 1px solid rgba(255, 255, 255, 0.16);
       box-shadow: 
-        0 16px 36px rgba(0, 0, 0, 0.45),
+        0 14px 32px rgba(0, 0, 0, 0.45),
         inset 0 1px 1px rgba(255, 255, 255, 0.32);
     }
 
@@ -589,11 +521,11 @@
       border: none;
       background: transparent;
       color: rgba(255, 255, 255, 0.68);
-      font-family: 'Inter', sans-serif;
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
       font-size: 0.78rem;
       font-weight: 500;
       cursor: pointer;
-      transition: all 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+      transition: background-color 0.25s ease, color 0.25s ease;
     }
 
     .dock-btn:hover {
@@ -615,6 +547,13 @@
       border-radius: 50%;
       display: inline-block;
       box-shadow: 0 0 8px currentColor;
+    }
+
+    /* 🥀 */
+    @media (prefers-reduced-motion: reduce) {
+      .liquid-blob, .liquid-glass-card, .glass-orb, .rose-emoji, .main-headline, .status-dot {
+        animation: none !important;
+      }
     }
   </style>
 </head>
@@ -659,7 +598,7 @@
           </h1>
 
           <p class="sub-caption">
-            404!!!!!!!
+            ................................,.,.,.,.,.
           </p>
         </div>
       </section>
@@ -695,105 +634,117 @@
       let targetRotateY = 0;
       let currentRotateX = 0;
       let currentRotateY = 0;
-      let isHovering = false;
+      let pointerX = 0;
+      let pointerY = 0;
+      let pointerDirty = false;
+      let rafId = null;
+      let cardRect = card.getBoundingClientRect();
+      let halfW = window.innerWidth * 0.5;
+      let halfH = window.innerHeight * 0.5;
+
+      // 🥀
+      function updateMetrics() {
+        cardRect = card.getBoundingClientRect();
+        halfW = window.innerWidth * 0.5;
+        halfH = window.innerHeight * 0.5;
+      }
+      window.addEventListener('resize', updateMetrics, { passive: true });
+
+      /* 🥀 */
+      function renderLoop() {
+        if (pointerDirty) {
+          card.style.setProperty('--mouse-x', `${(pointerX - cardRect.left).toFixed(1)}px`);
+          card.style.setProperty('--mouse-y', `${(pointerY - cardRect.top).toFixed(1)}px`);
+          pointerDirty = false;
+        }
+
+        const diffX = targetRotateX - currentRotateX;
+        const diffY = targetRotateY - currentRotateY;
+
+        if (Math.abs(diffX) > 0.01 || Math.abs(diffY) > 0.01) {
+          currentRotateX += diffX * 0.1;
+          currentRotateY += diffY * 0.1;
+          cardWrapper.style.transform = `rotateX(${currentRotateX.toFixed(2)}deg) rotateY(${currentRotateY.toFixed(2)}deg)`;
+          rafId = requestAnimationFrame(renderLoop);
+        } else {
+          currentRotateX = targetRotateX;
+          currentRotateY = targetRotateY;
+          cardWrapper.style.transform = `rotateX(${currentRotateX.toFixed(2)}deg) rotateY(${currentRotateY.toFixed(2)}deg)`;
+          rafId = null;
+        }
+      }
+
+      function scheduleRender() {
+        if (!rafId) {
+          rafId = requestAnimationFrame(renderLoop);
+        }
+      }
 
       /* 🥀 */
       function handlePointerMove(clientX, clientY) {
-        const rect = card.getBoundingClientRect();
-        
-        // 🥀
-        const relX = clientX - rect.left;
-        const relY = clientY - rect.top;
-        card.style.setProperty('--mouse-x', `${relX}px`);
-        card.style.setProperty('--mouse-y', `${relY}px`);
+        pointerX = clientX;
+        pointerY = clientY;
+        pointerDirty = true;
 
-        // 🥀
-        const centerX = window.innerWidth / 2;
-        const centerY = window.innerHeight / 2;
-        const normX = (clientX - centerX) / centerX; // 🥀
-        const normY = (clientY - centerY) / centerY; // 🥀
+        const normX = (clientX - halfW) / halfW;
+        const normY = (clientY - halfH) / halfH;
+        targetRotateY = normX * 10;
+        targetRotateX = -normY * 10;
 
-        const maxTilt = 11; // 🥀
-        targetRotateY = normX * maxTilt;
-        targetRotateX = -normY * maxTilt;
+        scheduleRender();
       }
 
       // 🥀
-      window.addEventListener('mousemove', (e) => {
-        isHovering = true;
+      window.addEventListener('pointermove', (e) => {
         handlePointerMove(e.clientX, e.clientY);
       }, { passive: true });
 
       // 🥀
-      window.addEventListener('touchmove', (e) => {
-        if (e.touches.length > 0) {
-          isHovering = true;
-          handlePointerMove(e.touches[0].clientX, e.touches[0].clientY);
-        }
-      }, { passive: true });
-
-      // 🥀
-      window.addEventListener('mouseleave', () => {
-        isHovering = false;
+      function resetTilt() {
         targetRotateX = 0;
         targetRotateY = 0;
-      });
-
-      window.addEventListener('touchend', () => {
-        isHovering = false;
-        targetRotateX = 0;
-        targetRotateY = 0;
-      });
-
-      /* 🥀 */
-      function animateTilt() {
-        const ease = 0.085;
-        currentRotateX += (targetRotateX - currentRotateX) * ease;
-        currentRotateY += (targetRotateY - currentRotateY) * ease;
-
-        cardWrapper.style.transform = `rotateX(${currentRotateX.toFixed(3)}deg) rotateY(${currentRotateY.toFixed(3)}deg)`;
-        requestAnimationFrame(animateTilt);
+        scheduleRender();
       }
-      requestAnimationFrame(animateTilt);
+      window.addEventListener('pointerleave', resetTilt, { passive: true });
+      window.addEventListener('pointercancel', resetTilt, { passive: true });
 
       /* 🥀 */
       function createGlassRipple(clientX, clientY) {
+        if (card.childElementCount > 10) return;
         const rect = card.getBoundingClientRect();
-        const x = clientX - rect.left;
-        const y = clientY - rect.top;
-
         const ripple = document.createElement('span');
         ripple.className = 'liquid-ripple';
-        ripple.style.left = `${x}px`;
-        ripple.style.top = `${y}px`;
+        ripple.style.left = `${clientX - rect.left}px`;
+        ripple.style.top = `${clientY - rect.top}px`;
 
         card.appendChild(ripple);
-        ripple.addEventListener('animationend', () => ripple.remove());
+        ripple.addEventListener('animationend', () => ripple.remove(), { once: true });
       }
 
       /* 🥀 */
       function spawnGlassBubbles(clientX, clientY) {
-        const count = 5;
-        for (let i = 0; i < count; i++) {
+        const frag = document.createDocumentFragment();
+        for (let i = 0; i < 4; i++) {
           const bubble = document.createElement('span');
           bubble.className = 'spawned-bubble';
           
-          const size = Math.random() * 18 + 8; // 🥀
-          const offsetX = (Math.random() - 0.5) * 70;
-          const offsetY = (Math.random() - 0.5) * 40;
-          const driftX = (Math.random() - 0.5) * 90;
-          const duration = (Math.random() * 1.1 + 1.4).toFixed(2) + 's';
+          const size = (Math.random() * 16 + 8).toFixed(1);
+          const offsetX = (Math.random() - 0.5) * 64;
+          const offsetY = (Math.random() - 0.5) * 36;
+          const driftX = ((Math.random() - 0.5) * 84).toFixed(1);
+          const duration = (Math.random() * 0.9 + 1.3).toFixed(2) + 's';
 
           bubble.style.width = `${size}px`;
           bubble.style.height = `${size}px`;
-          bubble.style.left = `${clientX + offsetX}px`;
-          bubble.style.top = `${clientY + offsetY}px`;
+          bubble.style.left = `${(clientX + offsetX).toFixed(1)}px`;
+          bubble.style.top = `${(clientY + offsetY).toFixed(1)}px`;
           bubble.style.setProperty('--drift-x', `${driftX}px`);
           bubble.style.setProperty('--dur', duration);
 
-          document.body.appendChild(bubble);
-          bubble.addEventListener('animationend', () => bubble.remove());
+          bubble.addEventListener('animationend', () => bubble.remove(), { once: true });
+          frag.appendChild(bubble);
         }
+        document.body.appendChild(frag);
       }
 
       // 🥀
@@ -807,8 +758,8 @@
         if (e.key === 'Enter' || e.key === ' ') {
           e.preventDefault();
           const rect = card.getBoundingClientRect();
-          const cx = rect.left + rect.width / 2;
-          const cy = rect.top + rect.height / 2;
+          const cx = rect.left + rect.width * 0.5;
+          const cy = rect.top + rect.height * 0.5;
           createGlassRipple(cx, cy);
           spawnGlassBubbles(cx, cy);
         }
@@ -825,15 +776,13 @@
       themeButtons.forEach((btn) => {
         btn.addEventListener('click', (e) => {
           e.stopPropagation();
-          const selectedTheme = btn.getAttribute('data-set-theme');
-          document.body.setAttribute('data-theme', selectedTheme);
+          document.body.setAttribute('data-theme', btn.getAttribute('data-set-theme'));
 
           themeButtons.forEach((b) => b.classList.remove('active'));
           btn.classList.add('active');
 
-          // 🥀
           const rect = card.getBoundingClientRect();
-          createGlassRipple(rect.left + rect.width / 2, rect.top + rect.height / 2);
+          createGlassRipple(rect.left + rect.width * 0.5, rect.top + rect.height * 0.5);
         });
       });
     })();
